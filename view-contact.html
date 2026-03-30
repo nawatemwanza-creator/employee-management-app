@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <script>
+        function showDetails() {
+            alert ("This is a placeholder for viewing full employee details.");
+        }
+        function editContact() {
+            alert ("Edit employee details (placeholder popup).");
+        }
+        function deleteContact() {
+            confirm("Are you sure you want to delete?");
+        }
+    </script>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="new-contact.html">New Contact</a></li>
+            <li><a href="view-contact.html">View All Contacts</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h2>All Employee Contacts</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Tools</th>
+                </tr>
+            </thead>
+
+                <tr>
+                    <td>Ann Mutiga</td>
+                    <td>amutiga@gmail.com</td>
+                    <td>+254722436733</td>
+                    <td>
+                        <button class="details-btn" onclick="showDetails()">Details</button>
+                        <button class="edit-btn" onclick="editContact()">Edit</button>
+                        <button class="delete-btn" onclick="deleteContact ()">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Carren Nyaboke</td>
+                    <td>cnyaboke@gmail.com</td>
+                    <td>+254728432753</td>
+                    <td>
+                        <button class="details-btn" onclick="showDetails()">Details</button>
+                        <button class="edit-btn" onclick="editContact()">Edit</button>
+                        <button class="delete-btn" onclick="deleteContact ()">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Cecilia Nyokabi Njoroge</td>
+                    <td>cnjoroge@gmail.com</td>
+                    <td>+254716493392</td>
+                    <td>
+                        <button class="details-btn" onclick="showDetails()">Details</button>
+                        <button class="edit-btn" onclick="editContact()">Edit</button>
+                        <button class="delete-btn" onclick="deleteContact ()">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Charles Onyango</td>
+                    <td>conyango@gmail.com</td>
+                    <td>+254724997563</td>
+                    <td>
+                        <button class="details-btn" onclick="showDetails()">Details</button>
+                        <button class="edit-btn" onclick="editContact()">Edit</button>
+                        <button class="delete-btn" onclick="deleteContact ()">Delete</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Christine Mogeni</td>
+                    <td>cmogeni@gmail.com</td>
+                    <td>+254741667329</td>
+                    <td>
+                        <button class="details-btn" onclick="showDetails()">Details</button>
+                        <button class="edit-btn" onclick="editContact()">Edit</button>
+                        <button class="delete-btn" onclick="deleteContact ()">Delete</button>  
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+        <script src="main.js"></script>
+        
+    </nav>
+</body>
+</html>
